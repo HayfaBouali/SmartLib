@@ -76,6 +76,31 @@ Codes : `201` à la création, `404` pour un identifiant inconnu, `400` pour une
 
 Testé avec Postman (requête de type MCP : `tools/list` puis `tools/call`),
 et avec un assistant IA via un connecteur MCP.
+## Démonstration
+
+### Test avec Postman (requête de type MCP)
+
+Connexion à `http://localhost:8090/mcp`, liste des tools et appel de `get_all_adherents` :
+
+![Postman : tools/call get_all_adherents](docs/postman-get-all-adherents.png)
+
+### Test avec un assistant IA (connecteur MCP)
+
+L'assistant choisit lui-même les tools à partir de leurs descriptions.
+
+**Liste des livres** (`get_all_livres`) :
+
+![Liste des livres](docs/chatgpt-liste-livres.png)
+
+![Statistiques du catalogue](docs/chatgpt-statistiques.png)
+
+**Inscription d'un adhérent** (`add_adherent`) :
+
+![Inscription d'un adhérent](docs/chatgpt-inscription-adherent.png)
+
+**Cas d'erreur** : livre inexistant (`ResourceNotFoundException`) :
+
+![Livre introuvable](docs/chatgpt-livre-introuvable.png)
 
 ## Auteure
 
